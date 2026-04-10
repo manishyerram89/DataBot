@@ -1,4 +1,4 @@
-# Voice Data Prep Agent (LangGraph + AutoGen)
+# Voice Data Prep Agent LangGraph
 
 This is a **minimal starter** that lets you control a data-preprocessing pipeline with your **voice**.
 It combines:
